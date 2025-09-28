@@ -1,0 +1,1 @@
+<p align="center"> We are currently <strong>99th out of 255 teams</strong> at the <strong>TEKNOFEST 2025 Hepsiburada AI-Powered Address Resolution Hackathon</strong>,  with an <strong>F1 Score of 0.53</strong> via our model. <p>
